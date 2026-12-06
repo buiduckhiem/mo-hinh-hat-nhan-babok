@@ -150,25 +150,34 @@
     }
 
     .theme-toggle {
+      width: 44px;
+      height: 44px;
       min-height: 44px;
-      padding: 0 var(--space-md);
+      padding: 0;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
       background: var(--surface-container);
       color: var(--on-surface);
-      border: 1px solid var(--outline);
-      border-radius: var(--rounded);
-      font-family: var(--font-label);
-      font-size: var(--label-size);
-      font-weight: 700;
-      letter-spacing: 0.03em;
+      border: 1px solid var(--outline-variant);
+      border-radius: 50%;
       cursor: pointer;
-      flex-shrink: 0;
       transition: border-color var(--dur-short) var(--ease-out),
-                  color var(--dur-short) var(--ease-out),
-                  box-shadow var(--dur-short) var(--ease-out);
+                  box-shadow var(--dur-short) var(--ease-out),
+                  background-color var(--dur-short) var(--ease-out),
+                  transform var(--dur-short) var(--ease-out);
     }
+    .theme-toggle .theme-icon { display: block; }
+    html[data-theme="dark"] .theme-toggle .icon-moon { display: none; }
+    html[data-theme="light"] .theme-toggle .icon-sun { display: none; }
+    html[data-theme="dark"] .theme-toggle .icon-sun { color: #5b9dff; }
+    html[data-theme="light"] .theme-toggle { background: #ffffff; }
+    html[data-theme="light"] .theme-toggle .icon-moon { color: #1d1733; }
     .theme-toggle:hover {
-      border-color: var(--primary);
-      color: var(--primary);
+      border-color: var(--outline);
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.22);
+      transform: translateY(-1px);
     }
 
     .views {
@@ -244,7 +253,7 @@
       <button type="button" class="tab" role="tab" id="tab-3d" data-view="3d" aria-controls="view-3d" aria-selected="false">3D</button>
       <button type="button" class="tab" role="tab" id="tab-3dvip" data-view="3dvip" aria-controls="view-3dvip" aria-selected="false">3D (VIP)</button>
     </div>
-    <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Chuyển sang chế độ sáng">☀ Sáng</button>
+    <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Chuyển sang chế độ sáng" title="Chuyển sang chế độ sáng"><svg class="theme-icon icon-sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><line x1="12" y1="1.5" x2="12" y2="4"/><line x1="12" y1="20" x2="12" y2="22.5"/><line x1="1.5" y1="12" x2="4" y2="12"/><line x1="20" y1="12" x2="22.5" y2="12"/><line x1="4.2" y1="4.2" x2="6" y2="6"/><line x1="18" y1="18" x2="19.8" y2="19.8"/><line x1="4.2" y1="19.8" x2="6" y2="18"/><line x1="18" y1="6" x2="19.8" y2="4.2"/></svg><svg class="theme-icon icon-moon" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button>
   </header>
 
   <main class="views" id="views">
@@ -281,8 +290,8 @@
       document.documentElement.setAttribute('data-theme', theme);
       var btn = document.getElementById('theme-toggle');
       if (btn) {
-        btn.textContent = theme === 'dark' ? '\u2600 Sáng' : '\u263e Tối';
         btn.setAttribute('aria-label', theme === 'dark' ? 'Chuyển sang chế độ sáng' : 'Chuyển sang chế độ tối');
+        btn.setAttribute('title', theme === 'dark' ? 'Chuyển sang chế độ sáng' : 'Chuyển sang chế độ tối');
       }
       VIEWS.forEach(function (v) {
         var frame = getFrame(v);

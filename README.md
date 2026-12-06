@@ -10,6 +10,8 @@ Toàn bộ nằm trong **một tệp duy nhất: `index.html`**, có thanh chuy�
 
 Có thể mở thẳng liên kết dạng `#2d`, `#3d` hoặc `#3dvip` để vào đúng phiên bản (ví dụ `.../mo-hinh-hat-nhan-babok/#3dvip`).
 
+Nút **☀ Sáng / ☾ Tối** ở góc phải thanh trên cùng chuyển chế độ sáng/tối cho cả 3 mục (mặc định là tối, lựa chọn được nhớ lại lần sau); riêng khung quả cầu 3D vẫn giữ nền tối để các hạt neon nhìn rõ.
+
 Đây là trang web tĩnh, không cần cài đặt hay build. Cần kết nối Internet để tải phông chữ, Three.js và Lucide từ CDN.
 
 ## Đưa lên GitHub Pages

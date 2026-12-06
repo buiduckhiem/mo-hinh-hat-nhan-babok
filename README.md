@@ -12,6 +12,8 @@ Có thể mở thẳng liên kết dạng `#2d`, `#3d` hoặc `#3dvip` để và
 
 Nút **☀ Sáng / ☾ Tối** ở góc phải thanh trên cùng chuyển chế độ sáng/tối cho cả 3 mục (mặc định là tối, lựa chọn được nhớ lại lần sau); riêng khung quả cầu 3D vẫn giữ nền tối để các hạt neon nhìn rõ.
 
+Các nút bấm làm theo phong cách Apple: nút tròn bầu (pill), viền mảnh, không còn phát sáng chói, trạng thái đang chọn chỉ tô màu nhạt; chữ trong tab "3D (VIP)" ở chế độ sáng dùng vàng đậm để vẫn đọc rõ.
+
 Đây là trang web tĩnh, không cần cài đặt hay build. Cần kết nối Internet để tải phông chữ, Three.js và Lucide từ CDN.
 
 ## Đưa lên GitHub Pages

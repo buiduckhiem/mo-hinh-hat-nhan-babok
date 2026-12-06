@@ -2,12 +2,13 @@
 
 Trang web tương tác minh họa mối liên hệ giữa 6 khái niệm cốt lõi BACCM và 6 Nhóm Kiến thức của BABOK® Guide v3.
 
-Toàn bộ nằm trong **một tệp duy nhất: `index.html`**, có thanh chuyển giữa hai phiên bản:
+Toàn bộ nằm trong **một tệp duy nhất: `index.html`**, có thanh chuyển giữa ba phiên bản:
 
 - **2D (chi tiết):** sơ đồ phẳng hai vòng kèm luồng Input – Output
 - **3D:** quả cầu tương tác (Three.js)
+- **3D (VIP):** quả cầu tương tác 3D kèm thư viện tra cứu trọn bộ 50 kỹ thuật (10.1 – 10.50)
 
-Có thể mở thẳng liên kết dạng `#2d` hoặc `#3d` để vào đúng phiên bản (ví dụ `.../mo-hinh-hat-nhan-babok/#3d`).
+Có thể mở thẳng liên kết dạng `#2d`, `#3d` hoặc `#3dvip` để vào đúng phiên bản (ví dụ `.../mo-hinh-hat-nhan-babok/#3dvip`).
 
 Đây là trang web tĩnh, không cần cài đặt hay build. Cần kết nối Internet để tải phông chữ, Three.js và Lucide từ CDN.
 
